@@ -1,5 +1,6 @@
 streamlit
-chromadb
+chromadb==1.5.9
+pypdf
 pymupdf
 google-genai
 tokenizers==0.22.1
