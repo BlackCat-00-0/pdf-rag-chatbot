@@ -1,0 +1,5 @@
+streamlit
+chromadb
+pymupdf
+google-genai
+tokenizers==0.22.1
